@@ -1,0 +1,14 @@
+2026-06-02 14:54:20,778 [INFO] Job started.
+2026-06-02 14:54:20,779 [INFO] Loading config from config.yaml
+2026-06-02 14:54:20,782 [INFO] Config loaded + validated. version=v1, seed=42, window=5
+2026-06-02 14:54:20,784 [ERROR] Validation or Runtime Error encountered: Input file not found at: data.csv
+2026-06-02 14:54:20,787 [INFO] Job ended. Status: error
+2026-06-02 14:56:15,030 [INFO] Job started.
+2026-06-02 14:56:15,031 [INFO] Loading config from config.yaml
+2026-06-02 14:56:15,035 [INFO] Config loaded + validated. version=v1, seed=42, window=5
+2026-06-02 14:56:15,036 [INFO] Loading dataset from data.csv
+2026-06-02 14:56:15,050 [INFO] Rows loaded: 10
+2026-06-02 14:56:15,054 [INFO] Computing rolling mean on close.
+2026-06-02 14:56:15,062 [INFO] Generating binary signal.
+2026-06-02 14:56:15,073 [INFO] Metrics summary: {'version': 'v1', 'rows_processed': 10, 'metric': 'signal_rate', 'value': 1.0, 'latency_ms': 49, 'seed': 42, 'status': 'success'}
+2026-06-02 14:56:15,078 [INFO] Job completed successfully. Status: success
